@@ -48,5 +48,9 @@ Criar a estrutura de tabelas no PhpMyAdmin
 `Migrated:  2019_08_19_000000_create_failed_jobs_table (719.87ms)`
 
 
+Instalar o Guzzle pra fazer requisições HTTP na API do Banco do Brasil:
+`composer require guzzlehttp/guzzle`
+
+
 
 
